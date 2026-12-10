@@ -1,5 +1,5 @@
 def jobSequencing(jobs):
-    # Sort jobs by profit in descending order
+
     jobs.sort(key=lambda x: x[2], reverse=True)
 
     max_deadline = max(job[1] for job in jobs)
